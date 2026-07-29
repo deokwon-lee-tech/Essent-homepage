@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- ==========================================================
+       SEO — 기본 메타 태그
+       ESSENT는 'PT샵'이 아닌 '움직임 회복 브랜드'로 검색·공유되어야 하므로
+       title / description / OG 카피에도 브랜드 철학 언어를 그대로 사용한다.
+  =========================================================== -->
+  <title>ESSENT | The Essence of Training — 본질적인 움직임을 위한 과학적 회복</title>
+  <meta name="description" content="ESSENT는 운동을 가르치지 않습니다. 당신의 몸에 원래 있던 본질적인 움직임을 과학적으로 되찾아 드립니다. Minimal, Scientific, Evidence-Based 트레이닝 브랜드 ESSENT." />
+  <meta name="keywords" content="ESSENT, 에센트, 프리미엄 PT, 움직임 회복, 재활 트레이닝, 무브먼트, 시니어 PT, 자세 교정, 근골격계 평가, 프라이빗 트레이닝" />
+  <meta name="author" content="ESSENT" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.essent.co.kr/" />
+
+  <!-- Open Graph / 소셜 공유 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ESSENT" />
+  <meta property="og:title" content="ESSENT | The Essence of Training" />
+  <meta property="og:description" content="가르치지 않습니다. 되찾아 드립니다. 본질적인 움직임을 위한, 과학적인 회복." />
+  <meta property="og:image" content="https://www.essent.co.kr/assets/og-image.jpg" />
+  <meta property="og:url" content="https://www.essent.co.kr/" />
+  <meta property="og:locale" content="ko_KR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ESSENT | The Essence of Training" />
+  <meta name="twitter:description" content="가르치지 않습니다. 되찾아 드립니다." />
+  <meta name="twitter:image" content="https://www.essent.co.kr/assets/og-image.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+  <meta name="theme-color" content="#161616" />
+
+  <!-- ==========================================================
+       폰트 — Pretendard(국문) + Inter(영문 보조)
+       두 웨이트만 우선 로드하여 초기 렌더링 성능을 확보한다 (Regular / Medium / SemiBold)
+  =========================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ==========================================================
+       구조화 데이터 (JSON-LD) — 지역/브랜드 검색 노출을 위한 최소 스키마
+  =========================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "ESSENT",
+    "slogan": "The Essence of Training",
+    "description": "운동을 가르치지 않고, 본질적인 움직임을 회복시키는 과학적 근거 기반의 프리미엄 트레이닝 스튜디오.",
+    "url": "https://www.essent.co.kr/",
+    "logo": "https://www.essent.co.kr/assets/favicon.svg",
+    "priceRange": "Premium"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- 접근성: 키보드 사용자를 위한 본문 바로가기 -->
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <!-- ==========================================================
+       스크롤 진행 인디케이터 (시그니처 요소)
+       화면 우측에 아주 얇게 고정되어, 스크롤에 따라 채워지는 "호흡선".
+       브랜드의 시그니처 모티프(느린 호흡 / 회복의 곡선)를 UI 기능으로 연결한다.
+  =========================================================== -->
+  <div class="scroll-signature" aria-hidden="true">
+    <svg viewBox="0 0 4 400" preserveAspectRatio="none">
+      <line x1="2" y1="0" x2="2" y2="400" class="scroll-signature__track" />
+      <line x1="2" y1="0" x2="2" y2="400" class="scroll-signature__fill" id="scrollFill" />
+    </svg>
+  </div>
+
+  <!-- ==========================================================
+       HEADER / GNB
+       최소 항목만 노출, 스크롤 시 배경이 은은하게 나타나는 방식(투명 → 반투명)
+  =========================================================== -->
+  <header class="header" id="siteHeader" data-state="top">
+    <div class="header__inner">
+      <a href="#top" class="header__logo" aria-label="ESSENT 홈으로 이동">
+        <img src="assets/favicon.svg" alt="" class="header__logo-mark" width="28" height="28" />
+        <span>ESSENT</span>
+      </a>
+
+      <nav class="header__nav" aria-label="주 메뉴">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#program">Program</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#space">Space</a>
+        <a href="#contact" class="header__nav-cta">상담 예약</a>
+      </nav>
+
+      <button class="header__menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 모바일 전용 풀스크린 내비게이션 -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴" data-open="false">
+    <a href="#philosophy">Philosophy</a>
+    <a href="#program">Program</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#space">Space</a>
+    <a href="#contact">상담 예약</a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ==========================================================
+         SCENE 1 — HERO
+         목적: "여기는 헬스장이 아니다"라는 인식을 0~10초 안에 각인.
+         정보를 주지 않고 무드와 호흡으로 시선을 붙잡는다.
+    =========================================================== -->
+    <section class="hero" id="top" aria-label="ESSENT 소개">
+      <div class="hero__bg" aria-hidden="true">
+        <!-- 실제 프로덕션에서는 이 영역을 저채도 슬로우모션 영상으로 교체 -->
+        <div class="hero__gradient"></div>
+        <div class="hero__grain"></div>
+        <svg class="hero__line" viewBox="0 0 1200 600" preserveAspectRatio="none">
+          <path id="breathPath"
+                d="M -50 420 C 150 200, 350 200, 480 380 C 610 560, 820 560, 1000 260 C 1120 60, 1250 60, 1300 180"
+                fill="none" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow reveal">The Essence of Training</p>
+        <h1 class="hero__title">
+          <span class="reveal-word">가르치지</span> <span class="reveal-word">않습니다.</span><br />
+          <span class="reveal-word">되찾아</span> <span class="reveal-word">드립니다.</span>
+        </h1>
+        <p class="hero__subtitle reveal">
+          ESSENT는 운동을 가르치는 곳이 아니라,<br class="only-desktop" />
+          당신 몸에 원래 있던 움직임을 다시 찾아드리는 곳입니다.
+        </p>
+        <a href="#philosophy" class="btn btn--ghost reveal">
+          Discover ESSENT <span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-label">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SCENE 2 — PROBLEM RECOGNITION
+         목적: 방문자가 스스로의 몸에 대한 불편함을 자각하게 한다.
+         자극적인 Before/After 없이, 질문형 카피로 사려 깊게 접근.
+    =========================================================== -->
+    <section class="section problem" aria-label="문제 인식">
+      <div class="container">
+        <p class="eyebrow reveal">Problem</p>
+        <h2 class="section__title reveal">
+          당신은 운동을 하고 있습니까,<br />
+          몸을 회복하고 있습니까.
+        </h2>
+        <div class="problem__grid">
+          <p class="problem__text reveal">
+            더 많이 움직일수록 몸이 편해질 거라 믿어왔습니다.
+            하지만 통증은 반복되고, 자세는 다시 무너지고,
+            운동은 어느새 또 하나의 스트레스가 되어 있습니다.
+          </p>
+          <p class="problem__text reveal">
+            문제는 노력이 아니라 방향이었습니다.
+            근육을 키우기 전에, 몸이 원래 알고 있던
+            움직임의 방식을 먼저 되짚어야 합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SCENE 3 — PHILOSOPHY REVEAL (다크 섹션)
+         목적: 브랜드의 핵심 철학 문장을 각인시키는 지점.
+         라이트→다크 전환으로 스크롤 리듬에 무게감을 준다.
+    =========================================================== -->
+    <section class="section section--dark philosophy" id="philosophy" aria-label="브랜드 철학">
+      <div class="container">
+        <p class="eyebrow reveal">Philosophy</p>
+        <blockquote class="philosophy__quote reveal">
+          "우리는 당신에게 운동을 가르치지 않습니다.<br />
+          당신 안에 있던 본래의 움직임을,<br />
+          다시 찾아드립니다."
+        </blockquote>
+        <p class="philosophy__desc reveal">
+          ESSENT의 모든 세션은 근력 증가가 아니라 움직임의 회복에서 시작합니다.
+          더 무겁게, 더 빠르게가 아니라 — 더 정확하게, 더 본질에 가깝게.
+          이것이 우리가 &lsquo;트레이닝&rsquo;이라는 단어 앞에
+          &lsquo;Essence&rsquo;를 두는 이유입니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SCENE 4 — THE SCIENCE
+         목적: Evidence-Based 키워드를 시각적 신뢰로 전환.
+         화려한 차트 대신 "하나의 데이터, 하나의 문장, 넓은 여백" 구조.
+    =========================================================== -->
+    <section class="section science" aria-label="과학적 근거">
+      <div class="container">
+        <p class="eyebrow reveal">The Science</p>
+        <h2 class="section__title reveal">감(感)이 아니라, 근거로 설계합니다.</h2>
+
+        <div class="science__grid">
+          <div class="science__item reveal">
+            <p class="science__stat">3<span>단계</span></p>
+            <p class="science__label">움직임 평가 프로토콜</p>
+            <p class="science__desc">관절 가동 범위, 좌우 비대칭, 호흡 패턴을 정량적으로 진단합니다.</p>
+          </div>
+          <div class="science__item reveal">
+            <p class="science__stat">1:1<span></span></p>
+            <p class="science__label">전 세션 프라이빗 진행</p>
+            <p class="science__desc">그룹 없이, 오직 한 사람의 몸에 맞춰 설계되는 회복 여정입니다.</p>
+          </div>
+          <div class="science__item reveal">
+            <p class="science__stat">0<span>개</span></p>
+            <p class="science__label">획일화된 루틴</p>
+            <p class="science__desc">모든 프로그램은 개인의 평가 데이터를 기반으로 매번 재설계됩니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SCENE 5 — THE PROGRAM (여정)
+         목적: 커리큘럼 나열이 아니라 '변화의 단계'로 서사화.
+         실제 순서가 있는 여정이므로 번호(01/02/03) 사용이 타당함.
+    =========================================================== -->
+    <section class="section program" id="program" aria-label="프로그램 여정">
+      <div class="container">
+        <p class="eyebrow reveal">The Program</p>
+        <h2 class="section__title reveal">세 단계로 이어지는, 회복의 여정</h2>
+
+        <ol class="program__list">
+          <li class="program__item reveal">
+            <span class="program__number">01</span>
+            <img src="assets/icon-assessment.svg" alt="" class="program__icon" width="48" height="48" />
+            <h3 class="program__name">Assessment</h3>
+            <p class="program__text">
+              무엇이 잘못되었는지가 아니라, 몸이 지금 어떤 방식으로
+              움직이고 있는지를 정밀하게 관찰하는 단계입니다.
+            </p>
+          </li>
+          <li class="program__item reveal">
+            <span class="program__number">02</span>
+            <img src="assets/icon-restoration.svg" alt="" class="program__icon" width="48" height="48" />
+            <h3 class="program__name">Restoration</h3>
+            <p class="program__text">
+              무너진 균형과 제한된 가동 범위를 되돌리며,
+              몸이 스스로를 다시 신뢰하도록 돕는 단계입니다.
+            </p>
+          </li>
+          <li class="program__item reveal">
+            <span class="program__number">03</span>
+            <img src="assets/icon-essence.svg" alt="" class="program__icon" width="48" height="48" />
+            <h3 class="program__name">Essence</h3>
+            <p class="program__text">
+              회복된 움직임이 일상 속 자연스러운 습관이 되는 단계.
+              비로소 본질적인 움직임에 도달합니다.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SCENE 6 — TRAINERS
+         목적: 자격증 나열이 아니라 관점을 소개, 사람이 곧 브랜드임을 증명.
+    =========================================================== -->
+    <section class="section trainers" id="trainers" aria-label="트레이너 소개">
+      <div class="container">
+        <p class="eyebrow reveal">People</p>
+        <h2 class="section__title reveal">가르치는 사람이 아니라, 곁에서 걷는 사람</h2>
+
+        <div class="trainers__grid">
+          <article class="trainer-card reveal">
+            <div class="trainer-card__photo" aria-hidden="true"></div>
+            <h3 class="trainer-card__name">Jiwon Kang</h3>
+            <p class="trainer-card__role">Movement Director</p>
+            <p class="trainer-card__quote">
+              "저는 근육을 만드는 사람이 아니라, 몸이 잊어버린 방식을
+              다시 상기시켜주는 사람이라고 생각합니다."
+            </p>
+          </article>
+          <article class="trainer-card reveal">
+            <div class="trainer-card__photo" aria-hidden="true"></div>
+            <h3 class="trainer-card__name">Doyoon Lee</h3>
+            <p class="trainer-card__role">Rehabilitation Coach</p>
+            <p class="trainer-card__quote">
+              "통증이 사라지는 것보다 중요한 건, 그 통증이 왜
+              생겼는지를 몸이 스스로 이해하게 되는 순간입니다."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SCENE 7 — SPACE (다크, 풀블리드)
+         목적: 공간의 질감으로 럭셔리를 증명. 텍스트 최소화.
+    =========================================================== -->
+    <section class="section section--dark space" id="space" aria-label="스튜디오 공간">
+      <div class="space__media" aria-hidden="true">
+        <div class="space__panel"></div>
+        <div class="space__panel"></div>
+        <div class="space__panel"></div>
+      </div>
+      <div class="container">
+        <p class="eyebrow reveal">Space</p>
+        <h2 class="section__title reveal">몸을 위한 공간은, 다르게 설계되어야 합니다.</h2>
+        <p class="space__desc reveal">
+          소음 대신 정적, 형광등 대신 자연광에 가까운 조도.
+          ESSENT의 공간은 운동을 위한 시설이 아니라,
+          회복을 위한 하나의 감각 경험으로 설계되었습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SCENE 8 — CLOSING / INVITATION
+         목적: 배타적이고 절제된 톤으로 마지막 CTA 노출.
+         이 페이지에서 유일하게 '적극적인' 버튼이 등장하는 지점.
+    =========================================================== -->
+    <section class="section closing" id="contact" aria-label="상담 예약">
+      <div class="container closing__inner">
+        <p class="eyebrow reveal">Invitation</p>
+        <h2 class="closing__title reveal">
+          모든 사람을 위한 곳은 아닙니다.
+        </h2>
+        <p class="closing__desc reveal">
+          당신의 몸을 진지하게 대할 준비가 되었다면,
+          ESSENT가 그 다음 단계를 함께하겠습니다.
+        </p>
+        <a href="mailto:hello@essent.co.kr" class="btn btn--primary reveal">상담 예약하기</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       FOOTER
+  =========================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">ESSENT</span>
+        <p class="footer__tagline">The Essence of Training</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="바닥글 메뉴">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#program">Program</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#space">Space</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__meta">
+        <p>서울시 강남구 · 상담 문의 hello@essent.co.kr</p>
+        <p>&copy; <span id="year"></span> ESSENT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
